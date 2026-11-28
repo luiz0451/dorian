@@ -18,7 +18,7 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/luizgustavo/dorian/vim"
+	"github.com/luiz0451/dorian/vim"
 )
 
 const (

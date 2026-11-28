@@ -1,4 +1,4 @@
-module github.com/luizgustavo/dorian
+module github.com/luiz0451/dorian
 
 go 1.27.4
 

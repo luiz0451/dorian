@@ -9,7 +9,7 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/luizgustavo/dorian/vim"
+	"github.com/luiz0451/dorian/vim"
 )
 
 type screen int
