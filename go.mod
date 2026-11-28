@@ -1,6 +1,6 @@
 module github.com/luiz0451/dorian
 
-go 1.27.4
+go 1.26.0
 
 require (
 	github.com/charmbracelet/bubbles v0.20.0
